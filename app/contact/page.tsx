@@ -1,224 +1,188 @@
 import Navbar from "../components/navbar";
 import Footer from "../components/footer";
+import { Phone, Mail, MapPin, Clock } from "lucide-react";
 
 export default function ContactPage() {
   return (
-    <div className="bg-[#f8f7f3] min-h-screen">
-        <Navbar/>
-      {/* Header */}
-      {/* <div className="border-b bg-white">
-        <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-          <h1 className="text-2xl font-bold text-green-900">
-            Abu-rofeeq
-          </h1>
+    <>
+      <Navbar />
 
-          <nav className="flex gap-8 text-gray-600">
-            <a href="/">Home</a>
-            <a href="/shop">Shop</a>
-            <a
-              href="/contact"
-              className="border-b-2 border-green-800 text-black"
-            >
-              Contact
-            </a>
-          </nav>
+      <main className="bg-gray-50 min-h-screen">
+        {/* Hero Section */}
+        <section className="bg-gradient-to-r from-green-900 to-green-700 text-white py-20">
+          <div className="max-w-7xl mx-auto px-6 text-center">
+            <h1 className="text-5xl md:text-6xl font-bold mb-4">
+              Get in Touch
+            </h1>
 
-          <div className="flex gap-4 text-xl">
-            <span>🛒</span>
-            <span>👤</span>
-          </div>
-        </div>
-      </div> */}
-
-      {/* Main Content */}
-      <div className="max-w-7xl mx-auto px-6 py-12">
-        <h2 className="text-5xl font-bold text-green-900 mb-3">
-          Get in Touch
-        </h2>
-
-        <p className="text-gray-600 mb-10 max-w-xl">
-          Have questions about our artisanal provisions or a recent order?
-          We're here to help you bring quality to your kitchen.
-        </p>
-
-        <div className="grid lg:grid-cols-3 gap-8">
-          {/* Contact Form */}
-          <div className="lg:col-span-2 bg-white p-8 rounded-xl shadow-sm">
-            <h3 className="text-2xl font-semibold mb-6">
-              Send us a Message
-            </h3>
-
-            <form className="space-y-5">
-              <div className="grid md:grid-cols-2 gap-4">
-                <div>
-                  <label className="text-sm text-gray-600">
-                    Name
-                  </label>
-                  <input
-                    type="text"
-                    placeholder="Your Name"
-                    className="w-full mt-1 p-3 border rounded-lg"
-                  />
-                </div>
-
-                <div>
-                  <label className="text-sm text-gray-600">
-                    Email
-                  </label>
-                  <input
-                    type="email"
-                    placeholder="aburofeeqstore@gmail.com"
-                    className="w-full mt-1 p-3 border rounded-lg"
-                  />
-                </div>
-              </div>
-
-              <div>
-                <label className="text-sm text-gray-600">
-                  Subject
-                </label>
-
-                <select className="w-full mt-1 p-3 border rounded-lg">
-                  <option>Order Inquiry</option>
-                  <option>General Question</option>
-                  <option>Delivery Issue</option>
-                </select>
-              </div>
-
-              <div>
-                <label className="text-sm text-gray-600">
-                  Message
-                </label>
-
-                <textarea
-                  rows="5"
-                  placeholder="How can we help you today?"
-                  className="w-full mt-1 p-3 border rounded-lg"
-                />
-              </div>
-
-              <button className="bg-green-900 text-white px-8 py-3 rounded-full hover:bg-green-800">
-                Send Message
-              </button>
-            </form>
-          </div>
-
-          {/* Contact Details */}
-          <div className="space-y-4">
-            <div className="bg-white p-5 rounded-xl shadow-sm">
-              <h4 className="font-semibold mb-2">📞 Phone Support</h4>
-              <p className="font-bold">+234-913-072-9033</p>
-              <p className="text-sm text-gray-500">
-                Mon-Fri, 9am-6pm
-              </p>
-            </div>
-
-            <div className="bg-white p-5 rounded-xl shadow-sm">
-              <h4 className="font-semibold mb-2">✉️ Email Us</h4>
-              <p className="font-bold">
-                aburofeeq@gmail.com
-              </p>
-              <p className="text-sm text-gray-500">
-                Response within 24 hours
-              </p>
-            </div>
-
-            <div className="bg-white p-5 rounded-xl shadow-sm">
-              <h4 className="font-semibold mb-2">📍</h4>
-              <p className="font-bold">
-                isale ora 
-              <p className="text-gray-500">
-               ogbomoso oyo state
-              </p>
-              </p>
-            </div>
-
-            <div className="bg-[#ece8dc] p-5 rounded-xl">
-              <h4 className="font-bold text-xl mb-4">
-                Store Hours
-              </h4>
-
-              <div className="space-y-2 text-gray-700">
-                <div className="flex justify-between">
-                  <span>All Days</span>
-                  <span>08:00 AM - 08:00 PM</span>
-                </div>
-{/* 
-                <div className="flex justify-between">
-                  <span>Saturday</span>
-                  <span>09:00 AM - 06:00 PM</span>
-                </div>
-
-                <div className="flex justify-between">
-                  <span>Sunday</span>
-                  <span className="text-orange-500 font-semibold">
-                    Closed
-                  </span>
-                </div> */}
-              </div>
-            </div>
-          </div>
-        </div>
-
-        {/* Map Section */}
-        {/* <div className="mt-12 bg-gray-200 rounded-2xl h-[400px] flex items-center justify-center relative">
-          <div className="bg-white shadow-lg rounded-xl px-8 py-6 text-center">
-            <div className="text-4xl mb-2">📍</div>
-            <p>Find us here!</p>
-          </div>
-
-          <button className="absolute bottom-5 left-5 bg-white px-6 py-3 rounded-full shadow">
-            Open in Google Maps
-          </button>
-        </div> */}
-      </div>
-
-      {/* Footer
-      <footer className="bg-[#ece8dc] mt-16">
-        <div className="max-w-7xl mx-auto px-6 py-12 grid md:grid-cols-3 gap-10">
-          <div>
-            <h3 className="text-2xl font-bold text-green-900 mb-3">
-              Abu-rofeeq
-            </h3>
-
-            <p className="text-gray-600">
-              Premium artisanal provisions for the modern
-              kitchen. Quality and freshness guaranteed.
+            <p className="max-w-2xl mx-auto text-lg text-green-100">
+              We'd love to hear from you. Reach out with questions,
+              feedback, or inquiries about our products and services.
             </p>
           </div>
+        </section>
 
-          <div>
-            <h4 className="font-semibold mb-3">
-              COMPANY
-            </h4>
+        {/* Contact Section */}
+        <section className="max-w-7xl mx-auto px-6 py-16">
+          <div className="grid lg:grid-cols-3 gap-8">
 
-            <ul className="space-y-2 text-gray-600">
-              <li>About Us</li>
-              <li>Contact</li>
-              <li>Shipping Policy</li>
-            </ul>
+            {/* Contact Form */}
+            <div className="lg:col-span-2 bg-white p-8 rounded-3xl shadow-md">
+              <h2 className="text-3xl font-bold text-green-900 mb-6">
+                Send Us a Message
+              </h2>
+
+              <form className="space-y-5">
+                <div className="grid md:grid-cols-2 gap-4">
+                  <div>
+                    <label className="block mb-2 text-sm font-medium">
+                      Name
+                    </label>
+
+                    <input
+                      type="text"
+                      placeholder="Your Name"
+                      className="w-full border rounded-xl p-3 focus:outline-none focus:ring-2 focus:ring-green-700"
+                    />
+                  </div>
+
+                  <div>
+                    <label className="block mb-2 text-sm font-medium">
+                      Email
+                    </label>
+
+                    <input
+                      type="email"
+                      placeholder="aburofeeqstore@gmail.com"
+                      className="w-full border rounded-xl p-3 focus:outline-none focus:ring-2 focus:ring-green-700"
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label className="block mb-2 text-sm font-medium">
+                    Subject
+                  </label>
+
+                  <select className="w-full border rounded-xl p-3 focus:outline-none focus:ring-2 focus:ring-green-700">
+                    <option>Order Inquiry</option>
+                    <option>General Question</option>
+                    <option>Delivery Issue</option>
+                    <option>Partnership</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label className="block mb-2 text-sm font-medium">
+                    Message
+                  </label>
+
+                  <textarea
+                    rows={6}
+                    placeholder="How can we help you today?"
+                    className="w-full border rounded-xl p-3 focus:outline-none focus:ring-2 focus:ring-green-700"
+                  />
+                </div>
+
+                <button
+                  type="submit"
+                  className="bg-green-900 text-white px-8 py-3 rounded-full hover:bg-green-800 transition"
+                >
+                  Send Message
+                </button>
+              </form>
+            </div>
+
+            {/* Contact Information */}
+            <div className="space-y-5">
+
+              <div className="bg-white p-6 rounded-3xl shadow-md">
+                <Phone className="text-green-800 mb-3" size={28} />
+
+                <h3 className="font-bold text-lg mb-2">
+                  Phone Support
+                </h3>
+
+                <p className="font-semibold">
+                  +234 913 072 9033
+                </p>
+
+                <p className="text-gray-500 text-sm">
+                  Mon - Sun, 8:00 AM - 8:00 PM
+                </p>
+              </div>
+
+              <div className="bg-white p-6 rounded-3xl shadow-md">
+                <Mail className="text-green-800 mb-3" size={28} />
+
+                <h3 className="font-bold text-lg mb-2">
+                  Email Address
+                </h3>
+
+                <p className="font-semibold">
+                  aburofeeqstore@gmail.com
+                </p>
+
+                <p className="text-gray-500 text-sm">
+                  We reply within 24 hours
+                </p>
+              </div>
+
+              <div className="bg-white p-6 rounded-3xl shadow-md">
+                <MapPin className="text-green-800 mb-3" size={28} />
+
+                <h3 className="font-bold text-lg mb-2">
+                  Store Location
+                </h3>
+
+                <p className="font-semibold">
+                  Isale Ora
+                </p>
+
+                <p className="text-gray-500">
+                  Ogbomoso, Oyo State, Nigeria
+                </p>
+              </div>
+
+              <div className="bg-green-900 text-white p-6 rounded-3xl">
+                <Clock size={28} className="mb-3" />
+
+                <h3 className="font-bold text-lg mb-4">
+                  Store Hours
+                </h3>
+
+                <div className="flex justify-between">
+                  <span>Monday - Sunday</span>
+                  <span>8:00 AM - 8:00 PM</span>
+                </div>
+              </div>
+            </div>
+
           </div>
 
-          <div>
-            <h4 className="font-semibold mb-3">
-              SUPPORT
-            </h4>
+          {/* Map Placeholder */}
+          <div className="mt-12 bg-white rounded-3xl shadow-md p-10 text-center">
+            <MapPin
+              size={50}
+              className="mx-auto text-green-800 mb-4"
+            />
 
-            <ul className="space-y-2 text-gray-600">
-              <li>Privacy</li>
-              <li>Terms</li>
-              <li>FAQ</li>
-            </ul>
+            <h3 className="text-2xl font-bold mb-2">
+              Visit Our Store
+            </h3>
+
+            <p className="text-gray-600 mb-6">
+              Isale Ora, Ogbomoso, Oyo State, Nigeria
+            </p>
+
+            <button className="bg-green-900 text-white px-8 py-3 rounded-full hover:bg-green-800 transition">
+              Open Google Maps
+            </button>
           </div>
-        </div>
+        </section>
+      </main>
 
-        <div className="border-t text-center py-4 text-gray-500">
-          © 2026 Abu-rofeeq Provisions. Quality & Freshness
-          Guaranteed.
-        </div>
-      </footer> */}
-
-      <Footer/>
-    </div>
+      <Footer />
+    </>
   );
 }
